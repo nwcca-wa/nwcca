@@ -1,1 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f7dfb5"/><stop offset="1" stop-color="#f5eee2"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M0 18H36M18 0V36" stroke="#fff" opacity=".14"/></pattern></defs><rect width="800" height="600" fill="url(#sky)"/><rect width="800" height="600" fill="url(#grid)"/><circle cx="590" cy="160" r="89" fill="#c96a54" opacity=".88"/><path d="M0 345 125 201 197 283 303 133 445 340 554 248 800 401V600H0Z" fill="#69877b" opacity=".7"/><path d="M0 394 135 292 220 386 354 232 510 401 665 315 800 390V600H0Z" fill="#315c55"/><path d="M0 480Q145 415 276 471T545 462T800 447V600H0Z" fill="#244943"/><path d="M0 532Q140 475 290 530T590 530T800 509" stroke="#d7b879" stroke-width="2" fill="none" opacity=".8"/><g transform="translate(92 0)"><path d="M0 0V100M170 0V66" stroke="#7f2630" stroke-width="3"/><g fill="#9e2635" stroke="#e4b96f" stroke-width="2"><ellipse cy="145" rx="43" ry="47"/><ellipse cx="170" cy="104" rx="30" ry="35"/></g><g stroke="#e4b96f" fill="none" stroke-width="2"><ellipse cy="145" rx="19" ry="47"/><ellipse cx="170" cy="104" rx="13" ry="35"/><path d="M-22 99h44m-44 93h44M0 192v32m-8-32v25m16-25v25M155 69h30m-30 70h30m-15 0v24"/></g></g><g fill="none" stroke="#f5dca6" stroke-width="3" opacity=".85"><path d="M610 260q25-25 50 0h60q24 0 24 18h-99M455 90q20-20 42 0h57q20 0 20 14h-91"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 860" role="img" aria-labelledby="title desc">
+<title id="title">Mountain and sea — a Pacific Northwest landscape framed by a Chinese moon gate</title>
+<desc id="desc">An original stylized illustration of a snowy mountain, evergreen forests, the Salish Sea, red lanterns and a Chinese pavilion.</desc>
+<defs>
+ <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#f5edda"/><stop offset="1" stop-color="#e6dcc1"/></linearGradient>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e8dfc8"/><stop offset=".60" stop-color="#f7e9cd"/><stop offset="1" stop-color="#dde5d4"/></linearGradient>
+ <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#89a9a0"/><stop offset="1" stop-color="#416e73"/></linearGradient>
+ <pattern id="lattice" width="58" height="58" patternUnits="userSpaceOnUse"><path d="M0 0H58V58H0ZM15 0v15H0M58 15H43V0M0 43h15v15m43-15H43v15M15 29h28M29 15v28" fill="none" stroke="#947949" stroke-width="1" opacity=".23"/></pattern>
+ <clipPath id="view"><circle cx="460" cy="398" r="349"/></clipPath>
+ <g id="fir"><path d="M0 0-13 29-7 27-23 53-12 49-32 78-6 73-6 88H6V73L32 78 12 49 23 53 7 27 13 29Z" fill="currentColor"/></g>
+ <g id="cloud"><path d="M0 18h98q16 0 16-10t-16-10H73q-5-12-23-12T27-2H11Q0-2 0 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></g>
+ <g id="lantern"><path d="M0-110V-47" stroke="#8d4f3f" stroke-width="2"/><path d="M-23-47h46l5 9h-56Z" fill="#bca063"/><path d="M-29-38Q-53-2-29 35Q0 51 29 35Q53-2 29-38Z" fill="#a32e3a" stroke="#e4c184" stroke-width="1.7"/><path d="M-12-39Q-28-2-12 39M12-39Q28-2 12 39M0-40V41" stroke="#ddb777" stroke-width="1.4" fill="none"/><path d="M-24 40h48v7h-48ZM0 47v32m-7-25v20m14-20v20" fill="#bca063" stroke="#bca063" stroke-width="2"/></g>
+</defs>
+<rect width="920" height="860" fill="url(#paper)"/>
+<rect width="920" height="860" fill="url(#lattice)" opacity=".64"/>
+<circle cx="460" cy="398" r="366" fill="#e8dac0" stroke="#a98a51" stroke-width="2"/>
+<g clip-path="url(#view)">
+ <rect width="920" height="860" fill="url(#sky)"/>
+ <circle cx="673" cy="208" r="77" fill="#ba4544" opacity=".86"/>
+ <g color="#a99066" opacity=".74"><use href="#cloud" transform="translate(167 135)"/><use href="#cloud" transform="translate(714 300) scale(.78)"/><use href="#cloud" transform="translate(365 87) scale(.67)"/></g>
+ <!-- Layers of the North Cascades and a snowy volcanic summit. -->
+ <path d="M50 412 190 278 268 345 340 266 429 350 539 254 620 340 721 253 920 441V587H0Z" fill="#a5b6a4"/>
+ <path d="M-30 491 176 305 241 352 310 279 359 313 435 198 486 154 519 184 567 247 619 296 685 344 742 287 950 469V620H-30Z" fill="#6a8d83"/>
+ <path d="M310 365 435 198 486 154 519 184 567 247 619 296 562 275 542 286 505 236 486 247 459 209 432 250 414 244 389 286 369 280Z" fill="#faf4e6"/>
+ <path d="m486 154 24 37 34 47 23 9-22-20-26-43Z" fill="#d6ded2"/>
+ <path d="M0 470 115 367 209 422 293 349 404 456 540 376 660 452 765 366 920 447V593H0Z" fill="#42685b"/>
+ <path d="M-30 500Q110 425 226 492T434 490Q569 447 689 492T960 484V640H-30Z" fill="#315749"/>
+ <path d="M-10 537Q154 519 302 553T624 544T930 529V860H-10Z" fill="url(#sea)"/>
+ <g fill="none" stroke="#f8ebcd" stroke-width="2.5" stroke-linecap="round" opacity=".66"><path d="M105 601q56-12 114 0t114 0m60-27q48-8 99 0t99 0m-168 53q50-10 101 0t101 0m14 36q42-8 85 0t85 0M84 668q53-11 106 0t106 0M300 712q60-12 120 0t120 0M575 735q40-7 80 0t80 0"/></g>
+ <path d="M0 614Q109 552 228 601L336 677Q208 713 78 696L0 707Z" fill="#203f36"/>
+ <path d="M920 578Q803 546 746 605L664 670Q801 703 920 649Z" fill="#284b40"/>
+ <g color="#284b40"><use href="#fir" transform="translate(195 442) scale(.93)"/><use href="#fir" transform="translate(238 460) scale(.61)"/><use href="#fir" transform="translate(152 453) scale(.72)"/><use href="#fir" transform="translate(775 426) scale(.95)"/><use href="#fir" transform="translate(725 464) scale(.62)"/></g>
+ <g color="#1c4036"><use href="#fir" transform="translate(82 423) scale(1.95)"/><use href="#fir" transform="translate(138 470) scale(1.32)"/><use href="#fir" transform="translate(12 415) scale(2.4)"/><use href="#fir" transform="translate(842 394) scale(2)"/><use href="#fir" transform="translate(896 449) scale(1.55)"/></g>
+ <!-- A small traditional Chinese waterside pavilion, interpreted as a cultural bridge. -->
+ <path d="M588 654Q656 642 718 651" fill="none" stroke="#d8bd80" stroke-width="3"/>
+ <path d="M608 595H690V651H608Z" fill="#e8d5ad"/>
+ <path d="M613 596V650m24-54v54m25-54v54m24-54v54" stroke="#983542" stroke-width="6"/>
+ <path d="M593 596Q617 585 631 565L648 550 667 567Q680 585 705 596L699 600H598Z" fill="#273e34" stroke="#d2a65d" stroke-width="2"/>
+ <path d="M619 576Q648 568 679 576M648 550v-9" stroke="#bca063" stroke-width="2" fill="none"/>
+ <path d="M598 651h103v7H598Z" fill="#a32e3a"/>
+ <g color="#e7ce99" opacity=".75"><use href="#cloud" transform="translate(357 744) scale(1.8 .8)"/></g>
+</g>
+<circle cx="460" cy="398" r="349" fill="none" stroke="#9a2936" stroke-width="8"/>
+<circle cx="460" cy="398" r="357" fill="none" stroke="#b3975f" stroke-width="2"/>
+<g><use href="#lantern" transform="translate(145 151) scale(1.1)"/><use href="#lantern" transform="translate(784 165) scale(.85)"/></g>
+<path d="M0 786Q110 745 218 786T460 786T702 786T920 786V860H0Z" fill="#e8dcc0"/>
+<g fill="none" stroke="#a28754" stroke-width="1.8" opacity=".6"><path d="M-20 801Q100 760 220 801T460 801T700 801T940 801M-20 819Q100 778 220 819T460 819T700 819T940 819M-20 837Q100 796 220 837T460 837T700 837T940 837"/></g>
+</svg>
