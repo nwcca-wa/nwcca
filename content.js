@@ -1,6 +1,6 @@
 /* Edit this file to maintain public content. Empty links are intentionally inactive. */
 const NWCCA = {
-  settings: { email: 'presidentnwcca@gmail.com', address: 'NWCCA, P.O. Box 31245, Bellingham, WA 98228', wechatQR: '', xiaohongshuQR: '', membershipForm: '', volunteerForm: '', contactForm: '', donationLink: '', duesLink: '', sponsorshipPDF: '', bylawsPDF: '', financialPDF: '' },
+  settings: { email: 'presidentnwcca@gmail.com', address: 'NWCCA, P.O. Box 31245, Bellingham, WA 98228', wechatQR: '', xiaohongshuQR: '', membershipForm: 'https://docs.google.com/forms/d/e/1FAIpQLSdMzDNWmyYHQjV7lf1olfstxvwHINn8Y2-w1rtvj3HsPKdxFw/viewform', volunteerForm: '', contactForm: '', donationLink: '', duesLink: '', sponsorshipPDF: '', bylawsPDF: '', financialPDF: '' },
   // For an actual event: set demo:false, date:'2027-02-06', url:'https://...', and optional image:'assets/event.jpg'.
   events: [
     {"id":"archive-2022","demo":false,"status":"past","category":"community","theme":"green","date":"2022-11-22","title":["社区文化交流：当地媒体报道","社區文化交流：當地媒體報導","Community outreach: local press coverage"],"desc":["Salish Current 报道 NWCCA 的春节庆祝与夏季野餐等社区交流活动。日期为报道发布日期，并非单次活动日期。","Salish Current 報導 NWCCA 的春節慶祝與夏季野餐等社區交流活動。日期為報導發布日期，並非單次活動日期。","Salish Current reported on NWCCA's Lunar New Year celebrations and summer picnics. Date shown is the publication date, not an individual event date."],"url":"https://salish-current.org/2022/11/22/east-asian-markets-bridge-cultural-gaps-through-food/","image":""},
