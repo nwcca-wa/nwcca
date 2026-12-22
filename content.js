@@ -1,6 +1,6 @@
 /* Edit this file to maintain public content. Empty links are intentionally inactive. */
 const NWCCA = {
-  settings: { email: '', address: '', wechatQR: '', xiaohongshuQR: '', membershipForm: '', volunteerForm: '', contactForm: '', donationLink: '', duesLink: '', sponsorshipPDF: '', bylawsPDF: '', financialPDF: '' },
+  settings: { email: 'presidentnwcca@gmail.com', address: 'NWCCA, P.O. Box 31245, Bellingham, WA 98228', wechatQR: '', xiaohongshuQR: '', membershipForm: '', volunteerForm: '', contactForm: '', donationLink: '', duesLink: '', sponsorshipPDF: '', bylawsPDF: '', financialPDF: '' },
   // For an actual event: set demo:false, date:'2027-02-06', url:'https://...', and optional image:'assets/event.jpg'.
   events: [
     {id:'spring',demo:true,status:'upcoming',category:'festival',theme:'red',date:'',title:['春节文化庆典','春節文化慶典','Lunar New Year Celebration'],poster:['新春同乐','新春同樂','Lunar New Year'],desc:['传统表演、家庭互动与社区团聚。','傳統表演、家庭互動與社區團聚。','Traditional performances, family activities and community gathering.'],url:'',image:''},
