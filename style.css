@@ -115,3 +115,23 @@ footer .grid{gap:36px}.footline{font-size:12px;border-color:#ffffff25;color:#d3d
 .brand img{width:72px;height:72px;aspect-ratio:1 / 1;object-fit:contain;flex:0 0 72px;display:block;padding:0;border-radius:0;box-shadow:none;background:transparent}
 @media(max-width:1120px){.brand img{width:64px;height:64px;flex-basis:64px}}
 @media(max-width:560px){.brand img{width:52px;height:52px;flex-basis:52px}}
+
+/* Featured 2027 Lunar New Year celebration: full poster and clear payment details. */
+.cny-feature{display:grid!important;grid-template-columns:minmax(0, .82fr) minmax(0,1.18fr);gap:0;overflow:hidden;border:1px solid #ddc69c;background:#fffaf0;border-radius:14px;box-shadow:0 8px 30px #4c302015;max-width:1080px;margin:0 auto 24px}
+.cny-art{position:relative;background:#881f24;display:flex;align-items:center;justify-content:center;min-width:0;padding:22px}
+.cny-poster{position:relative;display:block;max-width:100%;width:100%;z-index:1}
+.cny-poster img{display:block;max-width:100%;height:auto;width:100%;border-radius:4px;object-fit:contain;box-shadow:0 6px 20px #42101144}
+.cny-poster img[hidden],.cny-art.poster-unavailable .cny-poster{display:none!important}
+.cny-placeholder{position:absolute;inset:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;border:1px solid #efd18c88;color:#f8df9e;text-align:center;padding:20px}
+.cny-placeholder strong{font-family:Georgia,"Songti SC",serif;font-size:100px;line-height:1.15}
+.cny-art.poster-unavailable{min-height:330px}
+.cny-details{padding:clamp(24px,4vw,46px);align-self:center;min-width:0}
+.cny-tag{color:#9c2429;border:1px solid #cfaa68;background:#f9e8c5}
+.cny-details h3{color:#8c2227;font-size:clamp(26px,3vw,38px);line-height:1.3;margin:14px 0 12px;font-family:Georgia,"Songti SC",serif}
+.cny-intro{font-size:1.08rem;line-height:1.75;color:#314e42}
+.cny-info{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:12px 18px;margin:22px 0;line-height:1.6}
+.cny-info dt{font-weight:700;color:#8c2227}.cny-info dd{margin:0;overflow-wrap:anywhere}.cny-fees{font-weight:700;color:#8c2227}
+.cny-actions{display:flex;flex-wrap:wrap;gap:10px}.cny-actions .btn:first-child{background:#941e29;border-color:#941e29;color:white}
+.cny-scan{font-size:.9rem;color:#605b4a;margin:12px 0 20px}.cny-art.poster-unavailable+.cny-details .cny-scan{display:none}
+.cny-sponsors{border-top:1px solid #ddc69c;padding-top:18px}.cny-sponsors strong{color:#254b3e}.cny-sponsors ul{padding-left:20px;margin:8px 0 0;line-height:1.7}
+@media(max-width:760px){.cny-feature{grid-template-columns:1fr}.cny-art{padding:16px}.cny-poster{max-width:380px}.cny-details{padding:22px}.cny-info{gap:10px 12px}.cny-actions .btn{flex:1 1 auto}.cny-art.poster-unavailable{min-height:250px}.cny-placeholder strong{font-size:74px}}
