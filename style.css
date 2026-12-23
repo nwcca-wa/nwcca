@@ -138,3 +138,6 @@ footer .grid{gap:36px}.footline{font-size:12px;border-color:#ffffff25;color:#d3d
 
 /* Accessible contact message composer */
 .contact-message{display:grid;gap:12px;margin-top:16px}.contact-message label{display:grid;gap:5px;font-size:14px;font-weight:650;color:var(--dark)}.contact-message input,.contact-message textarea{width:100%;min-width:0;padding:10px 11px;border:1px solid #c9bfab;border-radius:5px;background:#fff;color:var(--ink);font:inherit;line-height:1.5}.contact-message textarea{resize:vertical}.contact-message input:focus,.contact-message textarea:focus{outline:2px solid var(--gold);outline-offset:2px}.contact-message .btn{justify-self:start}.contact-message .contact-help{font-size:12px;line-height:1.6;margin:0;color:var(--muted)}.contact-message #contact-status:empty{display:none}
+
+/* Public visit count; independent of route rendering and payment forms. */
+.visitor-counter{background:#203d35;color:#e9dfc7;border-top:1px solid #ffffff22;padding:12px 0 16px}.visitor-counter-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 12px;font-size:13px}.visitor-counter img{display:block;width:auto;height:20px;max-width:180px}.visitor-counter small{font-size:11px;color:#d1d8ce}
