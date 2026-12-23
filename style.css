@@ -135,3 +135,6 @@ footer .grid{gap:36px}.footline{font-size:12px;border-color:#ffffff25;color:#d3d
 .cny-scan{font-size:.9rem;color:#605b4a;margin:12px 0 20px}.cny-art.poster-unavailable+.cny-details .cny-scan{display:none}
 .cny-sponsors{border-top:1px solid #ddc69c;padding-top:18px}.cny-sponsors strong{color:#254b3e}.cny-sponsors ul{padding-left:20px;margin:8px 0 0;line-height:1.7}
 @media(max-width:760px){.cny-feature{grid-template-columns:1fr}.cny-art{padding:16px}.cny-poster{max-width:380px}.cny-details{padding:22px}.cny-info{gap:10px 12px}.cny-actions .btn{flex:1 1 auto}.cny-art.poster-unavailable{min-height:250px}.cny-placeholder strong{font-size:74px}}
+
+/* Accessible contact message composer */
+.contact-message{display:grid;gap:12px;margin-top:16px}.contact-message label{display:grid;gap:5px;font-size:14px;font-weight:650;color:var(--dark)}.contact-message input,.contact-message textarea{width:100%;min-width:0;padding:10px 11px;border:1px solid #c9bfab;border-radius:5px;background:#fff;color:var(--ink);font:inherit;line-height:1.5}.contact-message textarea{resize:vertical}.contact-message input:focus,.contact-message textarea:focus{outline:2px solid var(--gold);outline-offset:2px}.contact-message .btn{justify-self:start}.contact-message .contact-help{font-size:12px;line-height:1.6;margin:0;color:var(--muted)}.contact-message #contact-status:empty{display:none}
