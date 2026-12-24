@@ -141,3 +141,5 @@ footer .grid{gap:36px}.footline{font-size:12px;border-color:#ffffff25;color:#d3d
 
 /* Public visit count; independent of route rendering and payment forms. */
 .visitor-counter{background:#203d35;color:#e9dfc7;border-top:1px solid #ffffff22;padding:12px 0 16px}.visitor-counter-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 12px;font-size:13px}.visitor-counter img{display:block;width:auto;height:20px;max-width:180px}.visitor-counter small{font-size:11px;color:#d1d8ce}
+
+.registration-count{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;background:#f7eedb;border:1px solid #ddc69c;border-radius:8px;padding:13px 16px;margin:18px 0;color:#203d35}.registration-count strong{font-size:1.35rem;color:#951e24}.registration-count small{flex-basis:100%;color:#605b4a;font-size:.8rem}
