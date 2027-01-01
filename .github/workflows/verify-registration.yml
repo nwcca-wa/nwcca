@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '.github/workflows/verify-registration.yml'
+      - 'scripts/verify-registration.py'
 permissions:
   contents: read
 jobs:
@@ -11,7 +12,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Verify API without publishing private data
+        with:
+          persist-credentials: false
+      - name: Test payments endpoint directly
         env:
           ZEFFY_API_KEY: ${{ secrets.ZEFFY_API_KEY }}
         run: python3 scripts/verify-registration.py
