@@ -1,0 +1,17 @@
+name: Verify registration API
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/verify-registration.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify API without publishing private data
+        env:
+          ZEFFY_API_KEY: ${{ secrets.ZEFFY_API_KEY }}
+        run: python3 scripts/verify-registration.py
